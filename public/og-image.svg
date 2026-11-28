@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#08080a" />
+  <rect x="36" y="36" width="1128" height="558" rx="16" stroke="#27272a" stroke-width="2" />
+  <text x="96" y="210" fill="#d6d2c8" font-family="monospace" font-size="22" letter-spacing="4">PORTFOLIO // 2026</text>
+  <text x="96" y="290" fill="#f3f1ec" font-family="sans-serif" font-size="68" font-weight="700">DEPESH SIKARWAR</text>
+  <text x="96" y="355" fill="#a3a098" font-family="sans-serif" font-size="28">Software Developer · Competitive Programmer · Open-Source Contributor</text>
+  <text x="96" y="430" fill="#d4b483" font-family="monospace" font-size="22">ICPC Regionalist · Full-Stack Engineering · C++ / TypeScript / Python</text>
+  <g transform="translate(940, 315)">
+    <polygon points="0,-110 95,-55 95,55 0,110 -95,55 -95,-55" fill="#101013" stroke="#d4b483" stroke-width="3" />
+    <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" fill="#18181d" stroke="#d6d2c8" stroke-width="2" />
+    <circle cx="0" cy="0" r="14" fill="#f3f1ec" />
+  </g>
+</svg>
