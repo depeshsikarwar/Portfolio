@@ -43,7 +43,7 @@ export const PROJECTS: ProjectItem[] = [
       'Fail-closed Risk Guardian enforcing position size, daily loss, stop-loss, and exposure limits',
     ],
     stack: ['Python', 'FastAPI', 'Pydantic', 'Pandas', 'NumPy', 'SQLAlchemy', 'httpx'],
-    liveUrl: 'https://snappy-chestnut-gwj1s2v.tmp.now/',
+    liveUrl: 'https://artha-invest-ai.vercel.app/',
     githubUrl: 'https://github.com/depeshsikarwar/ARTHAInvestAI',
     status: 'Active Build',
     screenshotUrl: '',
